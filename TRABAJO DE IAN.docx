@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfil Ian Huerta</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    width:95%;
+    margin:auto;
+    padding:20px;
+}
+
+.header{
+    background:white;
+    color:black;
+    border-radius:30px;
+    padding:20px;
+    margin-top:20px;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.logo{
+    font-size:35px;
+    font-weight:bold;
+}
+
+.search{
+    background:#111;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-around;
+    background:black;
+    color:white;
+    padding:15px;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.bio{
+    text-align:center;
+    line-height:1.7;
+    font-size:15px;
+}
+
+.profile{
+    background:#111;
+    margin-top:30px;
+    border-radius:30px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.profile img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+}
+
+.plus{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:white;
+    color:black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:50px;
+    font-weight:bold;
+}
+
+.info{
+    flex:1;
+    padding:0 20px;
+}
+
+.info h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.cards{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:25px;
+    overflow:hidden;
+    border:2px solid white;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h2{
+    margin-bottom:10px;
+}
+
+.social{
+    margin-top:40px;
+    background:white;
+    color:black;
+    border-radius:30px;
+    padding:25px;
+    text-align:center;
+}
+
+.social h2{
+    margin-bottom:15px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:20px;
+}
+
+.buttons button{
+    background:black;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.buttons button:hover{
+    background:#333;
+}
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    padding:20px;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="top">
+            <div class="logo">IAN PROFILE</div>
+            <div class="search">🔍 Buscar</div>
+        </div>
+
+        <div class="menu">
+            <a href="#">HOME</a>
+            <a href="#">BIOGRAFÍA</a>
+            <a href="#">MÚSICA</a>
+            <a href="#">MOTOS</a>
+        </div>
+
+        <div class="bio">
+            Soy Ian Huerta Mejía, nací el 26 de marzo del 2008 y tengo 18 años.
+            Mi color favorito es el negro, me gusta escuchar música de todo tipo
+            y uno de mis hobbies favoritos son las motos de alta cilindrada.
+        </div>
+
+    </div>
+
+    <div class="profile">
+
+        <img src="https://i.imgur.com/8Km9tLL.jpg" alt="Foto perfil">
+
+        <div class="info">
+            <h1>Ian Huerta</h1>
+            <p>
+                Amante del color negro 🖤<br>
+                Fan de la música 🎵<br>
+                Apasionado por las motos de alta cilindrada 🏍️
+            </p>
+        </div>
+
+        <div class="plus">+</div>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1200&auto=format&fit=crop" alt="">
+            <div class="card-content">
+                <h2>Motos</h2>
+                <p>
+                    Las motos de alta cilindrada son una de mis mayores pasiones.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1200&auto=format&fit=crop" alt="">
+            <div class="card-content">
+                <h2>Música</h2>
+                <p>
+                    Escucho música de todo tipo dependiendo del momento y el ambiente.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop" alt="">
+            <div class="card-content">
+                <h2>Mi Estilo</h2>
+                <p>
+                    Mi estilo favorito siempre va acompañado del color negro.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="social">
+
+        <h2>Redes Sociales</h2>
+
+        <p>
+            Aquí puedes agregar tus redes sociales, Spotify, Instagram o TikTok.
+        </p>
+
+        <div class="buttons">
+            <button>Instagram</button>
+            <button>TikTok</button>
+            <button>Spotify</button>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 - Página personal de Ian Huerta Mejía
+    </div>
+
+</div>
+
+</body>
+</html>
